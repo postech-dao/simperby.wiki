@@ -7,3 +7,10 @@ Welcome to the simperby wiki!
 [2022-07-12](https://github.com/postech-dao/simperby/wiki/2022_07_12)
 
 [2022-07-19](https://github.com/postech-dao/simperby/wiki/2022_07_19)
+
+[2022-07-26](https://github.com/postech-dao/simperby/wiki/2022_07_26)
+
+[2022-08-02](https://github.com/postech-dao/simperby/wiki/2022_08_02)
+
+[2022-08-10](https://github.com/postech-dao/simperby/wiki/2022_08_10)
+
