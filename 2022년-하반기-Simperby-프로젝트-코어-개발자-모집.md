@@ -103,7 +103,7 @@ Email: `junhayang1@gmail.com`
 혹시 궁금한 점이 있으면 다음 연락처로 언제든지 고민하지말고 알려주세요!
 포항에 있으신 분은 간단히 커피 한잔 하면서 이 프로젝트에 대해서 이야기 하는 것도 좋으니 부담가지지 말고 연락주세요! 😜
 
-### Simperby 리드 개발자 컴퓨터공학과 양준하
+### Simperby 리드 개발자 양준하
 
 - Email: `junhayang1@gmail.com`
 - [Telegram](https://t.me/junha1)
