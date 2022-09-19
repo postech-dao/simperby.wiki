@@ -4,6 +4,11 @@
 
 **이에 함께할 오픈소스 코어 개발자를 모집합니다!**
 
+## PDAO가 뭔가요?
+
+PDAO는 Simperby 프로젝트의 관리주체이자 포스텍 블록체인 오픈소스 비영리재단입니다.
+자세한 소개는 [여기](https://github.com/postech-dao/pdao/blob/main/README.md)를 참고해주세요.
+
 ## 어떤 프로젝트인가요?
 
 다음 자료를 참고해주세요
