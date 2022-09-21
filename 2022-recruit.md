@@ -20,7 +20,7 @@ PDAO는 Simperby 프로젝트의 관리주체이자 포스텍 블록체인 오�
 
 기본적으로 Simperby 프로젝트의 프로토콜/인터페이스 디자인, 기능 구현, 버그 수정, 테스트 등 개발 전반에 대한 업무를 수행하게 됩니다.
 
-Simperby는 99퍼센트 이상 **Rust로 구현됩니다.**
+Simperby는 99퍼센트 이상 **Rust로 구현됩니다.** ([Rust가 무슨 언어인가요?](https://gist.github.com/junha1/d68da2537db7d31ef5e871c215dcd068))
 
 크게 다음과 같은 모듈이 있습니다.
 
