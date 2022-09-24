@@ -11,7 +11,11 @@ PDAO는 Simperby 프로젝트의 관리주체이자 포스텍 블록체인 오�
 
 ## 어떤 프로젝트인가요?
 
-다음 자료를 참고해주세요
+Simperby는 탈중앙화 조직을 운영하고 호스팅하는데에 특화되어 있는 블록체인 솔루션입니다.
+PDAD의 본체와 다름없는 PBC (PDAO Beacon Chain)을 구동하는 엔진으로 사용됩니다. 
+프로젝트 자체는 범용적이라 PDAO외에도 널리 사용될 것으로 기대 됩니다.
+
+자세한 내용은 다음 자료를 참고해주세요
 
 - [공식 Repo 및 README](https://github.com/postech-dao/simperby)
 - [프로토콜 소개](https://github.com/postech-dao/simperby/blob/main/docs/protocol_overview.md)
