@@ -63,6 +63,14 @@ Unlike most of today's DAOs that rely on multisig owners' trustworthiness (e.g.,
 
 Unlike most of today's blockchains, Simperby assumes that organization members are not always online, even though they host the blockchain network. This enables sporadic and lightweight node operation by participants, maintaining the network in a truly decentralized manner with a high level of member involvement.
 
+## Multichain Interoperability
+
+The Simperby protocol can trustlessly deliver any messages finalized on the Simperby chain. This means organizations can execute actions on other chains without relying on a trusted third party. Examples include treasury withdrawals, token minting, and interaction with other DApps.
+
+## Multichain Interoperability (cont.)
+
+This communication channel can be established using only a smart contract on the target chain. It is cost-effective and easy to implement, utilizing a light client to verify incoming messages. All blockchains with smart contract systems can be integrated with Simperby, requiring minimal effort for light client contract development and deployment.
+
 ## Storage
 
 As the Simperby protocol creates a standalone blockchain, it has its own storage that is synchronized among organization members. Simperby uses a novel storage model that can be directly presented in the file system. This means that a member can easily browse, upload, and update files just like using OneDrive or Dropbox.
@@ -74,13 +82,13 @@ As the Simperby protocol creates a standalone blockchain, it has its own storage
 - Simperby constructs a P2P network for governance processes and chat protocols.
 - Simperby utilizes Git as a storage model.
 
-## Who needs - DAOs
+## Use Cases - DAOs
 
 - DAO: as the definition of DAO demands.
-- Web3 infrastructures: Bridges, Oracles, etc.
+- Web3 infrastructures that require multichain interoperability : Bridges, Oracles, etc.
 - Multi-chain DApp governance: Lido, Stablecoins, etc.
 
-## Who needs - Institutions
+## Use Cases - Institutions
 
 - Centralized organizations (e.g., corporations) requiring external collaboration: consortiums, supply chains, public funding, etc.
 - Centralized organizations seeking programmable policies and additional security beyond plain multisig.
@@ -102,3 +110,4 @@ Simperby's light client can be integrated with Zodiac as a module that executes 
 2. User-friendly UI: this project currently implements core protocols and CLI tools only.
 3. Proof size and verification gas costs are reasonable but can be further reduced using ZKP.
 4. Smart contract systems are not yet supported.
+5. Currently only EVM-based chains are interoperable.
