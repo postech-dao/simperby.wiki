@@ -2,26 +2,26 @@
 
 ## 멘티
 
-<이름>: Github 아이디, 파트, 
+<이름>: Github 아이디, Discord 닉넴, 파트, 
 
-1. 함윤식: ham3798 
-2. 손민우: SonMinWoo
-3. 이다나: nibble2
-4. 김태완: yuhatown
-5. 이성태: stae1103
-6. 손정습: Jeongseup
-7. 나루미: 0xNarumi
-8. 최강훈: spagett1maker
-9. 최형석: hyungseok-choi
-10. 김세종: sejongk
-11. 남현종: noname0310
+1. 함윤식: ham3798, 윤식
+2. 손민우: SonMinWoo, 손민우
+3. 이다나: nibble2, 레몬
+4. 김태완: yuhatown, andywall
+5. 이성태: stae1103, 턴태
+6. 손정습: Jeongseup, Jeongseup | Cosmostation
+7. 나루미: 0xNarumi, Narumi
+8. 최강훈: spagett1maker, spagettimaker(최강훈)
+9. 최형석: hyungseok-choi, 형석
+10. 김세종: sejongk, 세종
+11. 남현종: noname0310, noname
 
 ## 멘토
 
-1. 양준하: junha1
-2. 박정훈: JeongHunP
-3. 김태훈: TomTaehoonKim
-4. 박진형: sigridjineth
+1. 양준하: junha1, Junha(양준하)
+2. 박정훈: JeongHunP, hun(박정훈)
+3. 김태훈: TomTaehoonKim, 가짜개발자(김태훈)
+4. 박진형: sigridjineth, Sigrid Jin
 
 
 
