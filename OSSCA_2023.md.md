@@ -23,7 +23,10 @@
 3. 김태훈: TomTaehoonKim, 가짜개발자(김태훈)
 4. 박진형: sigridjineth, Sigrid Jin
 
+## 스터디자료
 
+- [정습](https://jeongseup.notion.site/jeongseup/PDAO-Study-1-Vetomint-Tendermint-7a191dc66c2246f9a66f5ff5fcef8b9e)
+- [세종](https://docs.google.com/presentation/d/1cO_q7DmxFiD7wCxwcLjUva_ChbOukFOlUZ516zcGOxs/edit?usp=sharing)
+- [나루미](https://docs.google.com/presentation/d/1-YFfgvyMsQxAqPbjNTwFndCEZP919kepBiX4na5Ji4Q/edit?usp=sharing)
 
-## 멘토
 
