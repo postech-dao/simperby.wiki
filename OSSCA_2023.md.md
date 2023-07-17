@@ -30,3 +30,8 @@
 - [나루미](https://docs.google.com/presentation/d/1-YFfgvyMsQxAqPbjNTwFndCEZP919kepBiX4na5Ji4Q/edit?usp=sharing)
 - [태완](https://cdn.discordapp.com/attachments/1024314103562510356/1130096097310818404/230716_-_simperby.key)
 
+## 일정
+
+- 온라인회의: 매주 일요일 22시
+- 온라인모각코: 매주 수요일 21시-23시
+- 현실모각코: 그때그때, 진형님이 혹은 정습님이 정리해서 신청하는걸로
