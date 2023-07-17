@@ -8,7 +8,7 @@
 2. 손민우: SonMinWoo, 손민우
 3. 이다나: nibble2, 레몬
 4. 김태완: yuhatown, andywall
-5. 이성태: stae1103, 턴태
+5. 이성태: stae1102, 턴태
 6. 손정습: Jeongseup, Jeongseup | Cosmostation
 7. 나루미: 0xNarumi, Narumi
 8. 최강훈: spagett1maker, spagettimaker(최강훈)
