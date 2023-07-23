@@ -29,6 +29,7 @@
 - [세종](https://docs.google.com/presentation/d/1cO_q7DmxFiD7wCxwcLjUva_ChbOukFOlUZ516zcGOxs/edit?usp=sharing)
 - [나루미](https://docs.google.com/presentation/d/1-YFfgvyMsQxAqPbjNTwFndCEZP919kepBiX4na5Ji4Q/edit?usp=sharing)
 - [태완](https://cdn.discordapp.com/attachments/1024314103562510356/1130096097310818404/230716_-_simperby.key)
+- [현종](https://cdn.discordapp.com/attachments/1024314103562510356/1132669024262701067/simperby_repository__.pptx)
 
 ## 일정
 
