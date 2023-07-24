@@ -4,17 +4,17 @@
 
 <이름>: Github 아이디, Discord 닉넴, 파트, 
 
-1. 함윤식: ham3798, 윤식
-2. 손민우: SonMinWoo, 손민우
-3. 이다나: nibble2, 레몬
-4. 김태완: yuhatown, andywall
-5. 이성태: stae1102, 턴태
-6. 손정습: Jeongseup, Jeongseup | Cosmostation
-7. 나루미: 0xNarumi, Narumi
-8. 최강훈: spagett1maker, spagettimaker(최강훈)
-9. 최형석: hyungseok-choi, 형석
-10. 김세종: sejongk, 세종
-11. 남현종: noname0310, noname
+1. 함윤식: ham3798, 윤식 (컨센서스, 네트워크)
+2. 손민우: SonMinWoo, 손민우 (컨센서스)
+3. 이다나: nibble2, 레몬 (API)
+4. 김태완: yuhatown, andywall (암호학)
+5. 이성태: stae1102, 턴태 (API, 네트워크)
+6. 손정습: Jeongseup, Jeongseup | Cosmostation (컨센서스, 네트워크, 깃, 암호학)
+7. 나루미: 0xNarumi, Narumi (네트워크)
+8. 최강훈: spagett1maker, spagettimaker(최강훈) (암호학)
+9. 최형석: hyungseok-choi, 형석 (컨센서스, 깃)
+10. 김세종: sejongk, 세종 (네트워크)
+11. 남현종: noname0310, noname (네트워크, 깃, 암호학)
 
 ## 멘토
 
@@ -52,4 +52,11 @@
 
 그외 질문/답변 및 모각코 공지, 주요 개념 복습 및 현종님의 Git 발표
 
+## 7월 24일
 
+- 진형 태완 세종: #164 관련해서 일 분배하고 PR 여러명이 커밋해서 완성하기
+- 준하 정습 형석: Vetomint 테스트 구현 하기
+- 정훈 현종: drepo 테스트 추가하기
+- 정훈 
+
+ 
