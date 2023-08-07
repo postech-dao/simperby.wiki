@@ -158,7 +158,7 @@
 ### Dms Repository 팀
 - 내용: Git push/pull을 전부 DMS로 옮겨서 성능을 획기적으로 개선하자
 - 멘토: 정훈, 진형
-- 멘티: 현종 세종 루미 태완 성태
+- 멘티: 현종 세종 루미 성태
 
 ### NAT Traversal 팀
 - 내용: Simperby에게 NAT Traversal 기능을 탑재시키자
